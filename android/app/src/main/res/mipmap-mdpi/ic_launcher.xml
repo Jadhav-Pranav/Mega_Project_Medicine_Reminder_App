@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Blue background circle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,54 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0" />
+    
+    <!-- White medicine capsule -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,36 L42,72 Q42,78 48,78 L60,78 Q66,78 66,72 L66,36 Q66,30 60,30 L48,30 Q42,30 42,36" />
+    
+    <!-- Medical cross in the middle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,45 L54,63 M45,54 L63,54"
+        android:strokeWidth="3"
+        android:strokeColor="#2196F3" />
+    
+    <!-- Small dots for time indicators -->
+    <circle
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,54 m2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+    <circle
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,54 m2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+    
+    <!-- Heart symbol for health -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,24 C72,22 73,20 75,20 C77,20 78,22 78,24 C78,26 77,28 75,30 L72,33 L69,30 C67,28 66,26 66,24 C66,22 67,20 69,20 C71,20 72,22 72,24" />
+</vector>

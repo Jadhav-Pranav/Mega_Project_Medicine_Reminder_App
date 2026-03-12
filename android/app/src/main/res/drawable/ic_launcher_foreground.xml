@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,54 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0" />
+    
+    <!-- Medicine capsule/pill shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 m-12,0 a12,8 0 1,1 24,0 a12,8 0 1,1 -24,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,30 L42,78 Q42,84 48,84 L60,84 Q66,84 66,78 L66,30 Q66,24 60,24 L48,24 Q42,24 42,30" />
+    
+    <!-- Plus/medical cross -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,42 L54,66 M42,54 L66,54"
+        android:strokeWidth="4"
+        android:strokeColor="#2196F3" />
+    
+    <!-- Small heart for health -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,40 C70,36 72,34 74,34 C76,34 78,36 78,38 C78,40 76,42 74,44 L70,48 L66,44 C64,42 62,40 62,38 C62,36 64,34 66,34 C68,34 70,36 70,40" />
+</vector>
